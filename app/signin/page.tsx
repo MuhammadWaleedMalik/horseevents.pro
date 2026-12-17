@@ -82,9 +82,7 @@ export default function SignIn() {
             </Link>
           </div>
           <div className="mt-4 p-3 bg-blue-900/20 border border-blue-500/30 rounded text-xs text-blue-200">
-            <p className="font-bold mb-1">Admin Credentials:</p>
-            <p>Email: admin@saddle.com</p>
-            <p>Pass: @Abc123456</p>
+            <a href="/site-admin/" className="underline">HorseEvents admin sign-in</a>
           </div>
         </div>
       </div>
