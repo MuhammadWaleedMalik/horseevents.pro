@@ -16,9 +16,9 @@ export default function Home() {
     {
       title: 'Event Management App',
       description:
-        'SaddleBook receives, organizes and lets you manage all of your entries, schedules and results anywhere and anytime.',
+        'horseevents receives, organizes and lets you manage all of your entries, schedules and results anywhere and anytime.',
       items: [
-        'Become a SaddleBook Producer Now!',
+        'Become a horseevents Producer Now!',
         'Eliminate downloads with cutting edge cloud based technology',
         'Secure program instantly accessible and completely mobile',
         'Post event status and scoring from any location',
@@ -28,7 +28,7 @@ export default function Home() {
     {
       title: 'Connecting People and Events',
       description:
-        'SaddleBook expands your customer reach by publishing your event to people already interested in horse competitions.',
+        'horseevents expands your customer reach by publishing your event to people already interested in horse competitions.',
       items: [
         'Increase the size of your events',
         'Grow your network by connecting to relevant people',
@@ -41,7 +41,7 @@ export default function Home() {
     {
       title: 'Fully Integrated',
       description:
-        'SaddleBook allows you to promote your event, receive entries and payments, manage your show day schedule and publish scores and results all in one place.',
+        'horseevents allows you to promote your event, receive entries and payments, manage your show day schedule and publish scores and results all in one place.',
       link: {
         text: 'more...',
         href: '#more',
@@ -50,7 +50,7 @@ export default function Home() {
     {
       title: 'Financial Benefits',
       description:
-        'SaddleBook has no up front costs or fees and allows you to receive payments for your event long before show day.',
+        'horseevents has no up front costs or fees and allows you to receive payments for your event long before show day.',
       link: {
         text: 'more...',
         href: '#more',
@@ -60,9 +60,9 @@ export default function Home() {
 
   const successFeature = [
     {
-      title: 'Success with SaddleBook!',
+      title: 'Success with horseevents!',
       description:
-        'We care about your success using SaddleBook. Tap here to head over to our Rider & Producer Success page to learn more',
+        'We care about your success using horseevents. Tap here to head over to our Rider & Producer Success page to learn more',
     },
   ];
 
@@ -99,7 +99,7 @@ export default function Home() {
     {
       title: 'Easy and Convenient for Riders',
       description:
-        'SaddleBook allows the competitors to enter, manage and maintain current information about their horses, entries and results in one location.',
+        'horseevents allows the competitors to enter, manage and maintain current information about their horses, entries and results in one location.',
       link: {
         text: 'more...',
         href: '#more',
@@ -108,7 +108,7 @@ export default function Home() {
     {
       title: 'Producer Centered',
       description:
-        'SaddleBook is designed to let the event producer focus on hosting a outstanding event, leaving the stress to the competition.',
+        'horseevents is designed to let the event producer focus on hosting a outstanding event, leaving the stress to the competition.',
       link: {
         text: 'more...',
         href: '#more',
@@ -132,7 +132,7 @@ export default function Home() {
         showCategories={true}
       />
 
-      <FeatureSection title="Saddle Up with SaddleBook!" features={mainFeatures} />
+      <FeatureSection title="Saddle Up with horseevents!" features={mainFeatures} />
 
       <FeatureSection title="" features={successFeature} />
 
@@ -144,24 +144,24 @@ export default function Home() {
       />
 
       <VideoSection
-        title="Why Choose SaddleBook?"
-        subtitle="Time is Valuable - Choose SaddleBook"
+        title="Why Choose horseevents?"
+        subtitle="Time is Valuable - Choose horseevents"
       />
 
       <PlatformSection
         backgroundImage={BACKGROUND_IMAGE}
         title="SADDLEBOOK® EVENT MANAGEMENT PLATFORM"
-        subtitle="Let SaddleBook jumpstart your competition."
+        subtitle="Let horseevents jumpstart your competition."
       />
 
       <FeatureSection
-        title="SaddleBook® Event Management Platform"
+        title="horseevents® Event Management Platform"
         features={platformFeatures}
       />
 
       <ContentSection
         backgroundImage={BACKGROUND_IMAGE}
-        title="SaddleBook. An all in one horse event management platform capable of handling competitions of any type or scale with state of the art cloud based technology."
+        title="horseevents. An all in one horse event management platform capable of handling competitions of any type or scale with state of the art cloud based technology."
         subtitle="FOCUS ON WHAT IS IMPORTANT"
       />
 
@@ -170,17 +170,17 @@ export default function Home() {
       <TestimonialSection
         backgroundImage={BACKGROUND_IMAGE}
         title="TESTIMONIALS"
-        quote="SaddleBook saved my show. When the program I was using was not able to function the day before my event, SaddleBook rode in and managed my 400 horse event! Thank you SaddleBook"
+        quote="horseevents saved my show. When the program I was using was not able to function the day before my event, horseevents rode in and managed my 400 horse event! Thank you horseevents"
       />
 
       <CTASection
         backgroundImage={BACKGROUND_IMAGE}
         title="Have fun!"
-        description="Enjoy your horse and contact SaddleBook to manage your next competition."
+        description="Enjoy your horse and contact horseevents to manage your next competition."
       />
 
       <ContentSection
-        title="Contact SaddleBook to manage your next competition"
+        title="Contact horseevents to manage your next competition"
         content={
           <div className="space-y-4">
             <a
