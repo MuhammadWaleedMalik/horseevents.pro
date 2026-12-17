@@ -184,10 +184,10 @@ export default function Home() {
         content={
           <div className="space-y-4">
             <a
-              href="mailto:Info@saddlebook.com"
+              href="mailto:horseevents@info.com"
               className="text-xl text-blue-600 hover:text-blue-700 font-medium"
             >
-              Info@saddlebook.com
+              horseevents@info.com
             </a>
           </div>
         }
