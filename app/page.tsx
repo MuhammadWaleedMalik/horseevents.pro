@@ -127,7 +127,7 @@ export default function Home() {
 
       <HeroSection
         backgroundImage={BACKGROUND_IMAGE}
-        smallTitle="SADDLE UP WITH SADDLEBOOK!"
+        smallTitle="SADDLE UP WITH HorseEvents!"
         title="The complete online solution for horse competitions, from entries to management."
         showCategories={true}
       />
@@ -138,7 +138,7 @@ export default function Home() {
 
       <BackgroundSection
         backgroundImage={BACKGROUND_IMAGE}
-        smallTitle="WHY CHOOSE SADDLEBOOK?"
+        smallTitle="WHY CHOOSE HorseEvents?"
         title="Time is Valuable"
         showCategories={true}
       />
@@ -150,7 +150,7 @@ export default function Home() {
 
       <PlatformSection
         backgroundImage={BACKGROUND_IMAGE}
-        title="SADDLEBOOK® EVENT MANAGEMENT PLATFORM"
+        title="HorseEvents® EVENT MANAGEMENT PLATFORM"
         subtitle="Let horseevents jumpstart your competition."
       />
 

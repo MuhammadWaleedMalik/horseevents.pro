@@ -21,7 +21,7 @@ export default function Header() {
             <div className="bg-white text-black font-bold text-2xl px-3 py-1 rounded">
               SB
             </div>
-            <span className="text-white text-xl font-semibold">SaddleBook</span>
+            <span className="text-white text-xl font-semibold">HorseEvents</span>
           </Link>
 
           <nav className="flex items-center space-x-6">
