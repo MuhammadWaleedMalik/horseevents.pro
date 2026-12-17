@@ -35,10 +35,10 @@ export default function Footer() {
             <div>
               <h4 className="font-semibold text-gray-900 mb-2">Get in touch</h4>
               <a
-                href="mailto:horseevents@info.com"
+                href="mailto:contact@horseevents.invalid"
                 className="block hover:text-gray-900 transition-colors"
               >
-                horseevents@info.com
+                contact@horseevents.invalid
               </a>
             </div>
           </div>
